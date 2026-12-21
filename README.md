@@ -1,7 +1,7 @@
 ﻿
 # Rithika | Personal Portfolio
 
-**Intern ID:** cod123
+**Intern ID:** Cod123
 
 ## Live Demo
 
