@@ -39,5 +39,11 @@ I am a Computer Science Engineering student passionate about web development, pr
 This portfolio showcases my skills, projects, certifications, education, and learning journey in Computer Science Engineering.
 
 ---
+## 📝 Project Information
+
+**Project Name:** Personal Portfolio Website  
+**Intern ID:** Cod123  
+**Developed By:** Rithika  
+**Project Domain:** Frontend Web Development
 
 **Created by Rithika**
